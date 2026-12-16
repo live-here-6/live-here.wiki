@@ -6,7 +6,7 @@
 
 ### [2026-12-16 · 집 평가 API 부하 테스트 결과](https://github.com/live-here-6/live-here/wiki/Load-Test-2026-12-16)
 
-10·30 VU에서는 실패가 없었고, 50 VU에서 10,710건 중 12건이 시간 초과로 실패했습니다. [구간별 k6 결과와 Grafana 화면, 후속 검증 계획](https://github.com/live-here-6/live-here/wiki/Load-Test-2026-12-16)을 확인할 수 있습니다.
+가상 사용자 10명과 30명 구간에서는 모든 요청이 성공했습니다. 50명 구간에서는 10,710건 중 12건이 10초 안에 응답을 받지 못했습니다. [측정 결과와 그래프 8개를 읽는 방법](https://github.com/live-here-6/live-here/wiki/Load-Test-2026-12-16)을 확인할 수 있습니다.
 
 ### [집 평가 API 부하 테스트와 모니터링](https://github.com/live-here-6/live-here/wiki/Load-Testing)
 
